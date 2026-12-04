@@ -10,7 +10,8 @@
   var SEEN_KEY = "mo-intro-seen";
   var EASE = "cubic-bezier(.8,.05,0,1)";
   var EASE_LETTER = "cubic-bezier(.55,.05,0,1)";
-  var TOTAL_MS = 4400;
+  var TOTAL_MS = 2200;
+  var PACE = TOTAL_MS / 4400; // the letter and photo timings below were set for a 4.4 s intro
   var SKIP_EVENTS = ["keydown", "pointerdown", "wheel", "touchstart"];
 
   function seen() {
@@ -65,13 +66,13 @@
       list.forEach(function (ch, i) {
         anims.push(ch.animate(
           [{ opacity: 0, transform: "translateY(70%) skewY(4deg)", filter: "blur(4px)" }, { opacity: 1, transform: "none", filter: "blur(0)" }],
-          { duration: 1000, delay: 500 + wi * 200 + i * 32, easing: EASE_LETTER, fill: "both" }
+          { duration: 1000 * PACE, delay: (500 + wi * 200 + i * 32) * PACE, easing: EASE_LETTER, fill: "both" }
         ));
       });
     });
     anims.push(media.animate(
       [{ clipPath: "inset(40% 41% 30% 41% round 999px 999px 0 0)", opacity: 0 }, { clipPath: "inset(0% 0% 0% 0% round 0px 0px 0 0)", opacity: 1 }],
-      { duration: 1650, delay: 2650, easing: EASE, fill: "both" }
+      { duration: 1650 * PACE, delay: 2650 * PACE, easing: EASE, fill: "both" }
     ));
 
     var done = false;
