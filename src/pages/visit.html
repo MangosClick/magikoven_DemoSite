@@ -1,0 +1,92 @@
+<!--meta {"nav":"visit","title":"Visit & contact","description":"Find The Magik Oven in Palakkad: Court Road, Stadium Bypass Road and Calicut Bypass Road. Addresses, phone numbers, directions and cake orders.","ogImage":"places/storefront-evening"}-->
+<section class="vhero ground-night" data-tone="dark" aria-labelledby="vhero-title">
+  <div class="wrap vhero__grid">
+    <div class="vhero__copy">
+      <h1 class="t-display" id="vhero-title" data-lines>Keep calm<br>and <span class="accent-script">write on.</span></h1>
+      <p class="t-lead vhero__lead" data-rise>Three doors across Palakkad. {{site.hours}}.</p>
+      <div class="vhero__ctas" data-rise>
+        <a class="btn" href="{{tel}}" data-roll>Call {{site.phone}}</a>
+        <a class="btn btn--line" href="#write" data-roll>Send a message</a>
+      </div>
+    </div>
+    <figure class="vhero__media">
+      {{img places/storefront-night|The Magik Oven storefront glowing at night|(max-width: 900px) 100vw, 50vw|vhero__img|eager}}
+    </figure>
+  </div>
+</section>
+
+<section class="outlets ground-flour section" data-tone="light" aria-labelledby="outlets-title">
+  <div class="wrap">
+    <h2 class="t-h1 outlets__title" id="outlets-title" data-lines>Where to find us</h2>
+    {{block outlets}}
+  </div>
+</section>
+
+<section class="order ground-cream section" id="order" data-tone="light" aria-labelledby="order-title">
+  <div class="wrap order__grid">
+    <div>
+      <h2 class="t-h1" id="order-title" data-lines>Two days’ notice,<br>and it’s yours.</h2>
+    </div>
+    <ol class="order__steps" role="list">
+      <li data-rise><span class="order__n num">1</span><div><h3 class="t-h3">Pick a cake</h3><p class="t-muted">Browse all 27 on the <a class="link-line" href="cakes.html">cakes page</a>, in 1, 2 or 3 kg.</p></div></li>
+      <li data-rise style="--d:90ms"><span class="order__n num">2</span><div><h3 class="t-h3">Call your outlet</h3><p class="t-muted">At least 48 hours before pick-up. Court Road <a class="link-line num" href="tel:+919895766646">98957 66646</a>, Stadium Bypass <a class="link-line num" href="tel:+917356046464">73560 46464</a>, Calicut Bypass <a class="link-line num" href="tel:+916238570989">62385 70989</a>.</p></div></li>
+      <li data-rise style="--d:180ms"><span class="order__n num">3</span><div><h3 class="t-h3">Collect it</h3><p class="t-muted">Any day between 11 am and 9 pm. Online ordering is coming soon.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="write ground-night grain section" id="write" data-tone="dark" aria-labelledby="write-title">
+  <div class="wrap write__grid">
+    <div class="write__intro">
+      <h2 class="t-h1" id="write-title" data-lines>Write to us.</h2>
+      <p class="t-body t-muted" data-rise>Three quick questions, then your message opens in WhatsApp, ready to send. Prefer email? Write to <a class="link-line" href="mailto:{{site.email}}">{{site.email}}</a>.</p>
+    </div>
+    <form class="steps" data-enquiry novalidate aria-labelledby="write-title">
+      <div class="steps__progress" aria-hidden="true"><span data-steps-fill></span></div>
+      <p class="steps__count t-label num" aria-live="polite" data-steps-count>Step 1 of 3</p>
+
+      <fieldset class="step is-on" data-step>
+        <legend class="t-h2 step__q">What can we help with?</legend>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="topic" value="A cake order" required><span>A cake order</span></label>
+          <label class="choice"><input type="radio" name="topic" value="A party or bulk order"><span>A party or bulk order</span></label>
+          <label class="choice"><input type="radio" name="topic" value="Feedback"><span>Feedback</span></label>
+          <label class="choice"><input type="radio" name="topic" value="Something else"><span>Something else</span></label>
+        </div>
+        <p class="step__error" data-error="topic" role="alert" hidden></p>
+      </fieldset>
+
+      <fieldset class="step" data-step hidden>
+        <legend class="t-h2 step__q">Which outlet?</legend>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="outlet" value="Court Road"><span>Court Road</span></label>
+          <label class="choice"><input type="radio" name="outlet" value="Stadium Bypass Road"><span>Stadium Bypass Road</span></label>
+          <label class="choice"><input type="radio" name="outlet" value="Calicut Bypass Road"><span>Calicut Bypass Road</span></label>
+          <label class="choice"><input type="radio" name="outlet" value="Any outlet"><span>Any is fine</span></label>
+        </div>
+        <p class="step__error" data-error="outlet" role="alert" hidden></p>
+      </fieldset>
+
+      <fieldset class="step" data-step hidden>
+        <legend class="t-h2 step__q">How do we reach you?</legend>
+        <div class="fields">
+          <label class="field"><span class="t-label">Your name</span><input name="name" autocomplete="name" maxlength="80" required><span class="step__error" data-error="name" hidden></span></label>
+          <label class="field"><span class="t-label">Phone</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="16" placeholder="98765 43210" required><span class="step__error" data-error="phone" hidden></span></label>
+          <label class="field field--wide"><span class="t-label">Message</span><textarea name="message" rows="4" maxlength="800" placeholder="Cake, size, date, and anything we should know"></textarea><span class="step__error" data-error="message" hidden></span></label>
+        </div>
+      </fieldset>
+
+      <div class="step step--done" data-step-done hidden tabindex="-1">
+        <p class="t-h2">Your message is ready.</p>
+        <p class="t-muted">WhatsApp should have opened in a new tab with your message. Didn’t open? <a class="link-line" href="#" data-wa-fallback target="_blank" rel="noopener">Try again</a>, <a class="link-line" href="#" data-mail-fallback>send it by email</a>, or call <a class="link-line" href="{{tel}}">{{site.phone}}</a>.</p>
+        <button class="btn btn--line" type="button" data-steps-restart>Write another</button>
+      </div>
+
+      <div class="steps__nav" data-steps-nav>
+        <button class="btn btn--line" type="button" data-steps-back hidden>← Back</button>
+        <button class="btn" type="button" data-steps-next>Next →</button>
+        <button class="btn" type="submit" data-steps-send hidden>Open in WhatsApp ↗</button>
+      </div>
+    </form>
+  </div>
+</section>

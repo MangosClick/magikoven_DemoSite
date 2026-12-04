@@ -1,0 +1,39 @@
+{
+ "note": "Prices in ₹, as printed on our café menu boards. They can differ by outlet, so check at the counter.",
+ "groups": [
+  {"id":"chicken","label":"Fried chicken","sections":[
+   {"id":"magik-crispies","title":"Magik Crispies","intro":"Our fried chicken, three ways.","table":{
+     "columns":["Original","Peri Peri","Chilly Garlic"],
+     "rows":[["1 pc",[98,105,105]],["2 pc",[185,200,200]],["4 pc",[345,380,380]],["8 pc",[630,700,700]]]},
+    "items":[{"name":"Chicken Strips","price":"170","size":"3 pc"},{"name":"Chicken Strips","price":"230","size":"5 pc"},{"name":"Chic Tit Bits","price":"125"}]},
+   {"id":"grilled-fried","title":"Grilled & Fried","items":[{"name":"Cajun Chicken","price":"210"},{"name":"Pepper & Herb","price":"220"},{"name":"Chicken Parma","price":"180"},{"name":"Fried Chicken","price":"160"}]}
+  ]},
+  {"id":"breads","label":"Burgers & breads","sections":[
+   {"id":"burgers","title":"Burgers","items":[{"name":"Simplex","price":"125"},{"name":"Juicy Lucy","price":"150"},{"name":"Hummer","price":"175"},{"name":"The Bogan","price":"165"},{"name":"Brekkie Burger","price":"125"},{"name":"Lazy Lamb","price":"175"},{"name":"Samurai","price":"150"},{"name":"The China Man","price":"150"},{"name":"Shroom","price":"125"},{"name":"The Hook","price":"175"},{"name":"The Stack","price":"220"},{"name":"Big M","price":"125","signature":true},{"name":"Zen Hen","price":"200"},{"name":"Egg Unlimited","price":"105"},{"name":"Vegeese","price":"115"}]},
+   {"id":"baguettes","title":"Baguettes","items":[{"name":"Veg Paradise","price":"140"},{"name":"Salami Egg","price":"150"},{"name":"7 Inch","price":"185"},{"name":"Chic Lovers","price":"190"},{"name":"The Schnitz","price":"170"},{"name":"Meatballs","price":"165","signature":true},{"name":"Silly Chilly","price":"150"},{"name":"Paneerooo","price":"150"}]},
+   {"id":"wraps","title":"Wraps & Rolls","items":[{"name":"Chic Wrap","price":"115"},{"name":"Veg Wrap","price":"80"},{"name":"Grilled Steak Roll","price":"120"},{"name":"ETC Roll","price":"100"}]},
+   {"id":"sandwich","title":"Sandwich","items":[{"name":"Chic Mayo","price":"90"},{"name":"Egg Mayo","price":"85"},{"name":"Veg-ing","price":"80"},{"name":"Chilly Ching","price":"115","signature":true},{"name":"Chicken Steak","price":"150"},{"name":"Beef Steak","price":"140"},{"name":"Curried Egg","price":"100"}]},
+   {"id":"grilled-sandwich","title":"Grilled Sandwich","items":[{"name":"Chic Mushroom","price":"125"},{"name":"The Cheez","price":"100"},{"name":"We 4 Veg","price":"100"},{"name":"Pepper Chic","price":"150"},{"name":"Egg & Cheese","price":"110"},{"name":"Spicy Chic","price":"125"},{"name":"Pesto Chic Club","price":"160"},{"name":"B.D.F","price":"140"}]}
+  ]},
+  {"id":"pizza-pasta","label":"Pizza & pasta","sections":[
+   {"id":"pizza","title":"Pizza","intro":"The first pizzas in Palakkad came out of our Court Road oven in 1994.","items":[{"name":"Margherita","price":"160"},{"name":"Oh My Veg","price":"205"},{"name":"Paneer Tikka","price":"205"},{"name":"Chilly Chic","price":"205"},{"name":"Pepperoni","price":"200"},{"name":"Tandoori","price":"205"},{"name":"BBQ","price":"205"},{"name":"Monza Spl","price":"210"},{"name":"Chilly Fish","price":"210"},{"name":"Flowercon","price":"165"},{"name":"Cottage Cheese","price":"175"},{"name":"Peri Peri","price":"205","signature":true},{"name":"Shawarma","price":"215"},{"name":"Saucyage","price":"205"},{"name":"The Spartan","price":"220"},{"name":"Australian","price":"210"},{"name":"Meat Lovers","price":"225"}]},
+   {"id":"pasta","title":"Pasta","items":[{"name":"Carbonara","price":"270","signature":true},{"name":"Creamy Veg","price":"255"},{"name":"Napolitana","price":"240"},{"name":"Meat Ball","price":"290"},{"name":"Polo Pesto","price":"290"},{"name":"Lasagne","price":"170"},{"name":"Butter Cheese","price":"250"},{"name":"Pomodoro Fungi","price":"280"},{"name":"Spicy Marinara","price":"300"},{"name":"Olive Garlic Chic","price":"270"},{"name":"Mexican Alfredo","price":"275"}]}
+  ]},
+  {"id":"sides","label":"Sides","sections":[
+   {"id":"sides-list","title":"Sides","items":[{"name":"CC","price":"55"},{"name":"Fries","price":"70"},{"name":"Wedges","price":"85"},{"name":"MSP","price":"140"},{"name":"Smileys","price":"70"},{"name":"Meatballs","price":"120"},{"name":"Creamy Potato","price":"90"},{"name":"Mac & Cheese","price":"90"},{"name":"Fish & Chips","price":"165"},{"name":"Chicken Balls","price":"140"},{"name":"Cheesy Garlic Bread","price":"80"},{"name":"Nuggets","price":"80","size":"5 pc"},{"name":"Nuggets","price":"105","size":"7 pc"}]}
+  ]},
+  {"id":"sweet","label":"Waffles & sundaes","sections":[
+   {"id":"waffles","title":"Waffles","items":[{"name":"Belgian Chocolate","price":"80"},{"name":"Dulce de Leche","price":"110"},{"name":"Nuttex","price":"120"},{"name":"Snikkoos","price":"120"},{"name":"Cheese Cake","price":"130"}]},
+   {"id":"sundae","title":"Sundae","items":[{"name":"Browny Jr","price":"125"},{"name":"SD 2.0","price":"185"},{"name":"That's It","price":"140"},{"name":"D.B.C","price":"180"},{"name":"XYZ","price":"125","signature":true},{"name":"Creamy Fruit Salad","price":"190"},{"name":"CP Falooda","price":"160","signature":true},{"name":"Grasshopper","price":"125"},{"name":"Magik Sunrise","price":"125"},{"name":"Peanutty NaNa","price":"130"}]}
+  ]},
+  {"id":"drinks","label":"Coffee & shakes","sections":[
+   {"id":"hot","title":"Hot Beverage","items":[{"name":"Espresso","price":"40"},{"name":"Cappuccino","price":"75"},{"name":"Cafe Latte","price":"75"},{"name":"Flavoured Latte","price":"100"},{"name":"Mocha","price":"95"},{"name":"Mos Hot Choc","price":"110"},{"name":"Tea","price":"60"},{"name":"Spiced Chai","price":"70"},{"name":"Lemon Tea","price":"30"},{"name":"Green Tea","price":"50"}]},
+   {"id":"cold","title":"Cold Beverage","items":[{"name":"Vanilla","price":"80"},{"name":"Chocolate","price":"105"},{"name":"Expresso","price":"105"},{"name":"Smoothies","price":"125"},{"name":"Mojito","price":"125"},{"name":"Fruit Juice","price":"80"},{"name":"Royal CP","price":"120"},{"name":"Kweelime","price":"100"},{"name":"Lemon Iced Tea","price":"105"},{"name":"Fig and Honey","price":"110"},{"name":"Freaky Brownie","price":"180","signature":true},{"name":"WoW Red Velvet","price":"180","signature":true},{"name":"Dirty Mango","price":"120"},{"name":"Cookies & Cream","price":"125"},{"name":"Cashew Butterscotch","price":"125"},{"name":"Young Coconut","price":"105"}]}
+  ]}
+ ],
+ "counter": {
+  "title":"Ask at the counter",
+  "intro":"Not on the boards, but people come back for them.",
+  "items":["Screwdriver","Heritage chicken cutlet","Naadan snacks in Ramadan","Christmas plum cake","Ghee cake","Chocolate mousse cake","Croissants","Choco-chip cookies"]
+ }
+}

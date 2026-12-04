@@ -1,0 +1,32 @@
+{
+ "name": "The Magik Oven",
+ "tagline": "The taste that brings you back",
+ "url": "https://www.themagikoven.com",
+ "phone": "+91 90202 04646",
+ "phoneHref": "+919020204646",
+ "whatsapp": "919020204646",
+ "email": "magikoven@gmail.com",
+ "instagram": "https://www.instagram.com/themagikoven/",
+ "facebook": "https://www.facebook.com/themagikoven/",
+ "hours": "Open daily, 11 am – 10 pm",
+ "pickup": "Cake pick-up 11 am – 9 pm",
+ "outlets": [
+  {"id":"court-road","name":"Magik Oven, Court Road","since":"1994","lines":["15/335, Court Road, Sultanpet","Palakkad, Kerala 678001"],"phone":"+91 98957 66646","photo":"court-road","blurb":"Opened in 1994 by Chef Sri Sudhakar Gupta. The first place in Palakkad to serve pizzas and burgers."},
+  {"id":"stadium-bypass","name":"Magik Oven, Stadium Bypass Road","since":"","lines":["Stadium Bypass Road","Palakkad, Kerala 678001"],"phone":"+91 73560 46464","photo":"stadium-bypass","blurb":"A roomy café on a prime stretch of the bypass, with the full menu and space to linger."},
+  {"id":"calicut-bypass","name":"Magik Oven, Calicut Bypass Road","since":"","lines":["Calicut Bypass Road","Palakkad, Kerala 678001"],"phone":"+91 62385 70989","photo":"calicut-bypass","blurb":"Our newest, home to the signature items and the Magik wall of wings."}
+ ],
+ "reviews": [
+  {"quote":"I tried their shawarma pizza. It was tasty, thin crust, cheesy and yummy. It's a must try.","name":"Dr Swetha S","stars":5,"source":"Google","place":"Stadium Bypass Road","url":"https://www.google.com/maps/search/?api=1&query=The%20Magik%20Oven&query_place_id=ChIJmfvX3OVtqDsR6N1monBD14I"},
+  {"quote":"Absolutely loved this café! The menu has a great variety, and every dish I’ve tried has been delicious.","name":"Adarsh Dileep","stars":5,"source":"Google","place":"Calicut Bypass Road","url":"https://www.google.com/maps/search/?api=1&query=The%20Magik%20Oven&query_place_id=ChIJs2MH55JvqDsRngVRT9l7Ltg"},
+  {"quote":"Pizzas are mind-blowing.. no words to express.. every one should try atleast once.. and definitely you will be a great fan..","name":"Aparna R K","stars":5,"source":"Zomato","place":"","url":"https://www.zomato.com/palakkad/the-magik-oven-2-vidyut-nagar/reviews"},
+  {"quote":"All the snacks here are very tasty. The coffee is a bit strong but still good. The chicken loaf here is awesome. The bakery is well maintained and clean.","name":"Saranya","stars":5,"source":"Google","place":"Court Road","url":"https://www.google.com/maps/search/?api=1&query=The%20Magik%20Oven&query_place_id=ChIJ3dGfnottqDsRlJq9CJCb1wM"},
+  {"quote":"Magik Oven is one of the best bakeries in Palakkad since I remember.. The eateries you get there are fresh and mouthwatering..","name":"Mathew Alex","stars":4,"source":"Google","place":"Stadium Bypass Road","url":"https://www.google.com/maps/search/?api=1&query=The%20Magik%20Oven&query_place_id=ChIJmfvX3OVtqDsR6N1monBD14I"},
+  {"quote":"It's my favourite pasta spot.....Yummy pastas available here.. spicy marinara was different...","name":"Shiyas Mon","stars":5,"source":"Zomato","place":"","url":"https://www.zomato.com/palakkad/the-magik-oven-2-vidyut-nagar/reviews"}
+ ],
+ "stats": [
+  {"value":"1944","label":"Baking in Palakkad since"},
+  {"value":"84%","label":"Recommend us on Facebook"},
+  {"value":"2,237","label":"Facebook check-ins"},
+  {"value":"3","label":"Doors across town"}
+ ]
+}

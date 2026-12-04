@@ -1,0 +1,17 @@
+{
+  "name": "magikoven-web",
+  "private": true,
+  "description": "The Magik Oven website: static pages built from src/ into site/.",
+  "scripts": {
+    "assets": "python tools/build_assets.py",
+    "build": "node tools/build.mjs",
+    "serve": "python -m http.server 8917 --bind 127.0.0.1 --directory site",
+    "test": "node --test \"tests/unit/*.test.mjs\"",
+    "test:coverage": "node --test --experimental-test-coverage \"tests/unit/*.test.mjs\"",
+    "test:e2e": "python tests/e2e/flows.py",
+    "shots": "python tests/e2e/shots.py"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

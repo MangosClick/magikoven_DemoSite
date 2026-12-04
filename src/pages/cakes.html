@@ -1,0 +1,36 @@
+<!--meta {"nav":"cakes","title":"Cakes","description":"Twenty-seven fresh cream cakes from The Magik Oven, Palakkad, from Red Velvet and Rainbow to Kit Kat Mud Cake. See every layer, with prices per kg.","ogImage":"cakes/rainbow-layers"}-->
+<section class="chero ground-night grain" data-tone="dark" aria-labelledby="chero-title">
+  <div class="wrap chero__grid">
+    <div class="chero__copy">
+      <h1 class="t-display" id="chero-title" data-lines>Cakes, <span class="accent-script">layer</span><br>by layer.</h1>
+      <p class="t-lead chero__lead" data-rise>Twenty-seven fresh cream cakes, every one baked to order, and every one shown cut open so you can see the layers.</p>
+    </div>
+    <div class="chero__arches" aria-hidden="true">
+      <figure class="chero__arch" data-rise style="--d:100ms">{{img cakes/red-velvet-layers||(max-width: 900px) 30vw, 14vw}}</figure>
+      <figure class="chero__arch chero__arch--tall" data-rise style="--d:220ms">{{img cakes/black-velvet-layers||(max-width: 900px) 30vw, 14vw}}</figure>
+      <figure class="chero__arch" data-rise style="--d:340ms">{{img cakes/mango-layers||(max-width: 900px) 30vw, 14vw}}</figure>
+    </div>
+  </div>
+  <ul class="facts-strip wrap" role="list">
+    <li data-rise><span class="t-label">Notice</span><span class="t-h3">48 hours</span></li>
+    <li data-rise style="--d:80ms"><span class="t-label">Sizes</span><span class="t-h3">1, 2 or 3 kg</span></li>
+    <li data-rise style="--d:160ms"><span class="t-label">Pick-up</span><span class="t-h3">11 am – 9 pm</span></li>
+    <li data-rise style="--d:240ms"><span class="t-label">From</span><span class="t-h3 num">₹580 / kg</span></li>
+  </ul>
+</section>
+
+<section class="shop ground-flour section" data-tone="light" aria-label="All cakes">
+  <div class="wrap">
+    {{block cakeGrid}}
+  </div>
+</section>
+
+<section class="occasion ground-royal section" data-tone="dark" aria-labelledby="occasion-title">
+  <div class="wrap occasion__grid">
+    <h2 class="t-h1" id="occasion-title" data-lines>Birthday next week?</h2>
+    <div class="occasion__copy" data-rise>
+      <p class="t-lead">Call your nearest Magik Oven two days ahead and we’ll have it boxed and waiting. Online ordering is coming soon.</p>
+      <a class="btn" href="visit.html#order" data-roll>How to order <span class="arrow" aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>

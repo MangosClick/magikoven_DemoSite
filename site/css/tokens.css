@@ -1,0 +1,77 @@
+/* The Magik Oven: design tokens.
+   Night (oven sky) and flour (cream) are the two grounds; royal blue and red come
+   straight from the logo; crust (caramel) is the warm third colour. */
+
+@font-face { font-family: "Playfair Display"; src: url("../assets/fonts/playfair-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Playfair Display"; src: url("../assets/fonts/playfair-500.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Euphoria Script"; src: url("../assets/fonts/euphoria.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+/* "MO Sans" = Open Sans, with the rupee sign borrowed from Playfair (Open Sans has none). */
+@font-face { font-family: "MO Sans"; src: url("../assets/fonts/playfair-400.woff2") format("woff2"); unicode-range: U+20B9; font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "MO Sans"; src: url("../assets/fonts/opensans-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "MO Sans"; src: url("../assets/fonts/opensans-600.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+
+:root {
+  /* colour */
+  --night: #0a0c2c;
+  --night-2: #12153f;
+  --night-3: #1d2160;
+  --royal: #2e3192;
+  --royal-2: #252878;
+  --red: #ee1c25;
+  --red-ink: #c8141c;
+  --cream: #f7f0e3;
+  --cream-2: #efe4cf;
+  --flour: #fbf8f2;
+  --crust: #d08b4c;
+  --crust-ink: #93531f;
+  --ink: #14163a;
+
+  --on-dark: var(--cream);
+  --on-dark-2: rgb(247 240 227 / 0.66);
+  --on-dark-3: rgb(247 240 227 / 0.18);
+  --on-light: var(--ink);
+  --on-light-2: rgb(20 22 58 / 0.66);
+  --on-light-3: rgb(20 22 58 / 0.14);
+
+  /* type */
+  --f-display: "Playfair Display", Georgia, "Times New Roman", serif;
+  --f-sans: "MO Sans", "Open Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-script: "Euphoria Script", "Segoe Script", cursive;
+
+  --fs-mega: clamp(4.5rem, 15.5vw, 16rem);
+  --fs-display: clamp(3rem, 8.4vw, 8.5rem);
+  --fs-h1: clamp(2.6rem, 6vw, 6rem);
+  --fs-h2: clamp(2rem, 4.4vw, 4.4rem);
+  --fs-h3: clamp(1.45rem, 2.2vw, 2.1rem);
+  --fs-lead: clamp(1.2rem, 1.9vw, 1.85rem);
+  --fs-body: clamp(1rem, 0.95rem + 0.2vw, 1.1rem);
+  --fs-small: 0.875rem;
+  --fs-label: 0.72rem;
+
+  /* space & layout */
+  --gutter: clamp(1.15rem, 3.4vw, 3rem);
+  --section: clamp(5rem, 12vw, 11rem);
+  --max: 1680px;
+  --header-h: 76px;
+  --radius: 4px;
+  --arch: 50% 50% 0 0 / 34% 34% 0 0;
+
+  /* motion: names follow the reference sites' curves */
+  --ease-out: cubic-bezier(0.19, 1, 0.22, 1);
+  --ease-soft: cubic-bezier(0.215, 0.61, 0.355, 1);
+  --ease-inout: cubic-bezier(0.645, 0, 0, 1);
+  --ease-roll: cubic-bezier(0.4, 0, 0, 1);
+  --ease-intro: cubic-bezier(0.8, 0.05, 0, 1);
+  --t-fast: 0.18s;
+  --t-base: 0.34s;
+  --t-slow: 0.84s;
+
+  --z-header: 50;
+  --z-menu: 60;
+  --z-cursor: 90;
+  --z-veil: 100;
+}
+
+@media (max-width: 720px) {
+  :root { --header-h: 64px; }
+}

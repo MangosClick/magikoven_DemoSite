@@ -1,0 +1,496 @@
+{
+ "food": {
+  "cream-chocolate": {
+   "w": 1800,
+   "h": 1200
+  },
+  "burger-fries": {
+   "w": 1800,
+   "h": 1200
+  },
+  "cheesecake": {
+   "w": 1800,
+   "h": 1272
+  },
+  "freaky-brownie": {
+   "w": 1800,
+   "h": 1200
+  },
+  "wow-red-velvet": {
+   "w": 1800,
+   "h": 1179
+  },
+  "loaded-fries": {
+   "w": 1800,
+   "h": 1200
+  },
+  "paneer-pizza": {
+   "w": 1800,
+   "h": 1200
+  },
+  "coolers": {
+   "w": 1800,
+   "h": 1200
+  },
+  "waffle": {
+   "w": 1800,
+   "h": 1200
+  },
+  "brownie": {
+   "w": 1800,
+   "h": 1200
+  },
+  "cappuccino": {
+   "w": 1800,
+   "h": 1200
+  },
+  "black-velvet-whole": {
+   "w": 1800,
+   "h": 1200
+  },
+  "red-velvet-top": {
+   "w": 1800,
+   "h": 1306
+  },
+  "peri-peri-pizza": {
+   "w": 1800,
+   "h": 918
+  },
+  "meatballs-baguette": {
+   "w": 1800,
+   "h": 918
+  },
+  "big-m-burger": {
+   "w": 1800,
+   "h": 918
+  },
+  "french-fries": {
+   "w": 1800,
+   "h": 918
+  },
+  "chilly-ching": {
+   "w": 1800,
+   "h": 918
+  },
+  "veg-sandwich": {
+   "w": 1800,
+   "h": 918
+  },
+  "napolitana": {
+   "w": 1800,
+   "h": 1007
+  },
+  "carbonara": {
+   "w": 1800,
+   "h": 918
+  },
+  "falooda": {
+   "w": 1700,
+   "h": 827
+  },
+  "sundae-glasses": {
+   "w": 1800,
+   "h": 918
+  },
+  "hot-chocolate": {
+   "w": 1800,
+   "h": 918
+  },
+  "cake-counter": {
+   "w": 1800,
+   "h": 1012
+  },
+  "fly-burger": {
+   "w": 438,
+   "h": 303
+  },
+  "fly-cheese-pizza": {
+   "w": 438,
+   "h": 303
+  },
+  "fly-falooda": {
+   "w": 438,
+   "h": 303
+  },
+  "fly-choco-pastry": {
+   "w": 438,
+   "h": 303
+  },
+  "fly-opera-pastry": {
+   "w": 1800,
+   "h": 918
+  },
+  "fly-iced-coffee": {
+   "w": 438,
+   "h": 303
+  },
+  "fly-waffle-sundae": {
+   "w": 1800,
+   "h": 1200
+  },
+  "fly-crunch-cake": {
+   "w": 1800,
+   "h": 1200
+  },
+  "fly-pink-cake": {
+   "w": 1800,
+   "h": 1200
+  },
+  "fly-black-forest": {
+   "w": 1800,
+   "h": 1200
+  }
+ },
+ "places": {
+  "national-bakery": {
+   "w": 2000,
+   "h": 1175
+  },
+  "court-road": {
+   "w": 2000,
+   "h": 1175
+  },
+  "stadium-bypass": {
+   "w": 2000,
+   "h": 1175
+  },
+  "calicut-bypass": {
+   "w": 2000,
+   "h": 1175
+  },
+  "storefront-evening": {
+   "w": 2000,
+   "h": 1333
+  },
+  "storefront-night": {
+   "w": 1152,
+   "h": 546
+  },
+  "dining-room": {
+   "w": 2000,
+   "h": 1333
+  },
+  "dining-light": {
+   "w": 2000,
+   "h": 1333
+  },
+  "dining-wide": {
+   "w": 2000,
+   "h": 1333
+  },
+  "pendant-lights": {
+   "w": 2000,
+   "h": 1333
+  },
+  "star-ceiling": {
+   "w": 2000,
+   "h": 1333
+  },
+  "facade-day": {
+   "w": 2000,
+   "h": 1333
+  },
+  "wall-menu": {
+   "w": 2000,
+   "h": 1125
+  }
+ },
+ "cakes": {
+  "red-velvet-whole": {
+   "w": 1400,
+   "h": 933
+  },
+  "red-velvet-layers": {
+   "w": 1400,
+   "h": 933
+  },
+  "red-velvet-top": {
+   "w": 1400,
+   "h": 933
+  },
+  "rainbow-whole": {
+   "w": 1400,
+   "h": 933
+  },
+  "rainbow-layers": {
+   "w": 1400,
+   "h": 933
+  },
+  "kit-kat-mud-cake-whole": {
+   "w": 1400,
+   "h": 933
+  },
+  "kit-kat-mud-cake-layers": {
+   "w": 1400,
+   "h": 992
+  },
+  "kit-kat-mud-cake-top": {
+   "w": 1400,
+   "h": 993
+  },
+  "white-heaven-whole": {
+   "w": 1400,
+   "h": 933
+  },
+  "white-heaven-layers": {
+   "w": 1400,
+   "h": 933
+  },
+  "white-heaven-top": {
+   "w": 1400,
+   "h": 991
+  },
+  "black-velvet-whole": {
+   "w": 1400,
+   "h": 933
+  },
+  "black-velvet-layers": {
+   "w": 1400,
+   "h": 933
+  },
+  "black-velvet-top": {
+   "w": 1400,
+   "h": 1016
+  },
+  "nutella-whole": {
+   "w": 1400,
+   "h": 933
+  },
+  "nutella-layers": {
+   "w": 1400,
+   "h": 933
+  },
+  "nutella-top": {
+   "w": 1400,
+   "h": 905
+  },
+  "mango-whole": {
+   "w": 1400,
+   "h": 933
+  },
+  "mango-layers": {
+   "w": 1400,
+   "h": 1001
+  },
+  "mango-top": {
+   "w": 1400,
+   "h": 933
+  },
+  "bourbon-chocolate-fudge-whole": {
+   "w": 1400,
+   "h": 933
+  },
+  "bourbon-chocolate-fudge-layers": {
+   "w": 1400,
+   "h": 933
+  },
+  "bourbon-chocolate-fudge-top": {
+   "w": 1400,
+   "h": 1056
+  },
+  "black-forest-whole": {
+   "w": 1400,
+   "h": 933
+  },
+  "black-forest-layers": {
+   "w": 1400,
+   "h": 933
+  },
+  "black-forest-top": {
+   "w": 1400,
+   "h": 1075
+  },
+  "american-black-forest-whole": {
+   "w": 1400,
+   "h": 933
+  },
+  "american-black-forest-layers": {
+   "w": 1400,
+   "h": 933
+  },
+  "american-black-forest-top": {
+   "w": 1400,
+   "h": 1053
+  },
+  "whiteforest-whole": {
+   "w": 1400,
+   "h": 933
+  },
+  "whiteforest-layers": {
+   "w": 1400,
+   "h": 933
+  },
+  "whiteforest-top": {
+   "w": 1400,
+   "h": 933
+  },
+  "butterscotch-whole": {
+   "w": 1400,
+   "h": 933
+  },
+  "butterscotch-layers": {
+   "w": 1400,
+   "h": 933
+  },
+  "butterscotch-top": {
+   "w": 1400,
+   "h": 933
+  },
+  "vancho-whole": {
+   "w": 1400,
+   "h": 933
+  },
+  "vancho-layers": {
+   "w": 1400,
+   "h": 933
+  },
+  "vancho-top": {
+   "w": 1400,
+   "h": 933
+  },
+  "irish-coffee-whole": {
+   "w": 1400,
+   "h": 953
+  },
+  "irish-coffee-layers": {
+   "w": 1400,
+   "h": 933
+  },
+  "irish-coffee-top": {
+   "w": 1400,
+   "h": 933
+  },
+  "chocolate-truffle-whole": {
+   "w": 1400,
+   "h": 933
+  },
+  "chocolate-truffle-layers": {
+   "w": 1400,
+   "h": 933
+  },
+  "chocolate-truffle-top": {
+   "w": 1400,
+   "h": 916
+  },
+  "chocolate-indulgence-whole": {
+   "w": 1400,
+   "h": 902
+  },
+  "chocolate-indulgence-layers": {
+   "w": 1400,
+   "h": 947
+  },
+  "dark-fantasy-whole": {
+   "w": 1400,
+   "h": 933
+  },
+  "dark-fantasy-layers": {
+   "w": 1400,
+   "h": 933
+  },
+  "dark-fantasy-top": {
+   "w": 1400,
+   "h": 933
+  },
+  "double-chocolate-whole": {
+   "w": 1400,
+   "h": 933
+  },
+  "double-chocolate-layers": {
+   "w": 1400,
+   "h": 933
+  },
+  "double-chocolate-top": {
+   "w": 1400,
+   "h": 933
+  },
+  "triple-chocolate-whole": {
+   "w": 1400,
+   "h": 933
+  },
+  "triple-chocolate-layers": {
+   "w": 1400,
+   "h": 933
+  },
+  "mocha-whole": {
+   "w": 1400,
+   "h": 1020
+  },
+  "mocha-top": {
+   "w": 1400,
+   "h": 992
+  },
+  "american-brownie-whole": {
+   "w": 1400,
+   "h": 933
+  },
+  "american-brownie-top": {
+   "w": 1400,
+   "h": 990
+  },
+  "fudge-whole": {
+   "w": 1400,
+   "h": 933
+  },
+  "fudge-layers": {
+   "w": 1400,
+   "h": 933
+  },
+  "fudge-top": {
+   "w": 1400,
+   "h": 933
+  },
+  "peanut-chocolate-fudge-whole": {
+   "w": 1400,
+   "h": 898
+  },
+  "peanut-chocolate-fudge-layers": {
+   "w": 1400,
+   "h": 933
+  },
+  "peanut-chocolate-fudge-top": {
+   "w": 1400,
+   "h": 962
+  },
+  "apple-caramel-whole": {
+   "w": 1400,
+   "h": 1004
+  },
+  "apple-caramel-layers": {
+   "w": 1400,
+   "h": 933
+  },
+  "blueberry-whole": {
+   "w": 1400,
+   "h": 933
+  },
+  "blueberry-layers": {
+   "w": 1400,
+   "h": 933
+  },
+  "blueberry-top": {
+   "w": 1400,
+   "h": 933
+  },
+  "kiwi-whole": {
+   "w": 1400,
+   "h": 919
+  },
+  "kiwi-layers": {
+   "w": 1400,
+   "h": 933
+  },
+  "kiwi-top": {
+   "w": 1400,
+   "h": 933
+  },
+  "cheese-cake-whole": {
+   "w": 1400,
+   "h": 989
+  },
+  "cheese-cake-layers": {
+   "w": 1400,
+   "h": 919
+  }
+ }
+}

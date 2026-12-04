@@ -1,0 +1,34 @@
+{
+ "index.html": {
+  "desktop": [],
+  "mobile": []
+ },
+ "cakes.html": {
+  "desktop": [],
+  "mobile": []
+ },
+ "menu.html": {
+  "desktop": [],
+  "mobile": []
+ },
+ "story.html": {
+  "desktop": [],
+  "mobile": []
+ },
+ "gallery.html": {
+  "desktop": [],
+  "mobile": []
+ },
+ "visit.html": {
+  "desktop": [],
+  "mobile": []
+ },
+ "cakes/red-velvet.html": {
+  "desktop": [],
+  "mobile": []
+ },
+ "404.html": {
+  "desktop": [],
+  "mobile": []
+ }
+}
